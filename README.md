@@ -4,7 +4,7 @@
 💻 Aspiring Software Development Intern  
 📍 Bihar, India
 
-I am a student interested in building practical web applications and learning through real projects. I initiated **HomeeCart**, a family grocery-commerce platform, to help local retailers establish an online presence. I also contributed to **MediNova**, a hospital queue-management Progressive Web App developed with a five-member college team.
+I am a student interested in building practical web applications and learning through real projects. I initiated **HomeEcart**, a family grocery-commerce platform, to help local retailers establish an online presence. I also contributed to **MediNova**, a hospital queue-management Progressive Web App developed with a five-member college team.
 
 I use AI tools as learning and development assistants while actively strengthening my independent coding, debugging and problem-solving skills.
 
