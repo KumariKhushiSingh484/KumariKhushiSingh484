@@ -4,20 +4,22 @@
 💻 Aspiring Software Development Intern  
 📍 Bihar, India
 
-I am a student and product builder interested in developing practical web applications. I founded **HomeeCart**, a family grocery-commerce platform, and contributed to **MediNova**, a hospital queue-management Progressive Web App built with a five-member team.
+I am a student interested in building practical web applications and learning through real projects. I initiated **HomeeCart**, a family grocery-commerce platform, to help local retailers establish an online presence. I also contributed to **MediNova**, a hospital queue-management Progressive Web App developed with a five-member college team.
 
-I use AI tools as learning and development assistants, while actively strengthening my independent coding, debugging and problem-solving skills.
+I use AI tools as learning and development assistants while actively strengthening my independent coding, debugging and problem-solving skills.
 
 ## Projects
 
-### 🛒 HomeeCart
-A family grocery-commerce platform designed to help local retailers establish an online presence.
+### 🛒 HomeeCart — Founder & Product Developer
+
+A family grocery-commerce platform initiated to help local retailers establish an online presence.
 
 - Worked on customer and shop-admin workflows, including authentication, product discovery, cart, checkout, orders, inventory and product management.
 - **Tech:** React, Vite, Tailwind CSS, Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Functions and Vercel.
 - Project source code is maintained in a private repository.
 
 ### 🏥 MediNova
+
 A hospital queue-management web application and Progressive Web App (PWA), developed as part of a five-member college hackathon team.
 
 - Contributed across frontend development, backend integration, Firebase integration and deployment.
