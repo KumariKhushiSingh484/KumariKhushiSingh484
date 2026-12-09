@@ -1,4 +1,4 @@
-# Hi, I'm Khushi Singh 👋
+# Hi, I'm Kumari Khushi Singh 👋
 
 🎓 Final-year B.Tech Computer Science student (2027)  
 💻 Aspiring Software Development Intern  
@@ -15,8 +15,7 @@ A family grocery-commerce platform designed to help local retailers establish an
 
 - Worked on customer and shop-admin workflows, including authentication, product discovery, cart, checkout, orders, inventory and product management.
 - **Tech:** React, Vite, Tailwind CSS, Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Functions and Vercel.
-- Live platform: [homeecart.web.app](https://homeecart.web.app)
-- Source code is maintained in a private repository.
+- Project source code is maintained in a private repository.
 
 ### 🏥 MediNova
 A hospital queue-management web application and Progressive Web App (PWA), developed as part of a five-member college hackathon team.
@@ -25,7 +24,7 @@ A hospital queue-management web application and Progressive Web App (PWA), devel
 - Project workflows include patient registration, appointment-slot booking, payment verification, token allocation, live queue tracking and doctor/admin dashboards.
 - **Tech:** HTML, CSS, JavaScript, Firebase Authentication, Cloud Firestore, Firebase Storage, Cloud Functions and Firebase Hosting.
 - The team secured **Second Prize** at the college hackathon.
-- Project: [medi-nova.web.app](https://medi-nova.web.app)
+- **Status:** The project is not currently live; its deployment address has changed.
 
 ## Technical Skills
 
